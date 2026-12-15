@@ -1,0 +1,4 @@
+seed 42 normal stride 2 position 1152: control S10 'Active load (MW) (有功负荷)' = 100 + 10 * draw
+seed 42 normal stride 3 position 1200: control S4 'Key location 1 temperature (°C) (关键部位1温度)' = 30 + 1 * draw
+seeds 0-4999: 2 matches
+seeds 5000-10000: 0 matches

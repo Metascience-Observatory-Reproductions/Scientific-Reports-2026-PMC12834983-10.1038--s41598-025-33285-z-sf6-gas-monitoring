@@ -1,0 +1,49 @@
+table,row,Time,column,cell_text
+Table 2,1,2024/1/15 16:13,SF6 gas density/(kg/m³),6.234693922
+Table 2,1,2024/1/15 16:13,SF6 Gas Pressure/(MPa),0.565960797
+Table 2,1,2024/1/15 16:13,Key Loc. 1 Temp./(℃),25.09485586
+Table 2,2,2024/1/15 16:33,SF6 gas density/(kg/m³),6.178547404
+Table 2,2,2024/1/15 16:33,SF6 Gas Pressure/(MPa),0.551849008
+Table 2,2,2024/1/15 16:33,Key Loc. 1 Temp./(℃),24.47351746
+Table 2,3,2024/1/15 16:53,SF6 gas density/(kg/m³),6.106021969
+Table 2,3,2024/1/15 16:53,SF6 Gas Pressure/(MPa),0.538109271
+Table 2,3,2024/1/15 16:53,Key Loc. 1 Temp./(℃),25.09240664
+Table 2,4,2024/1/15 17:13,SF6 gas density/(kg/m³),5.916633422
+Table 2,4,2024/1/15 17:13,SF6 Gas Pressure/(MPa),0.533845372
+Table 2,4,2024/1/15 17:13,Key Loc. 1 Temp./(℃),25.40348071
+Table 2,5,2024/1/15 17:33,SF6 gas density/(kg/m³),5.874724005
+Table 2,5,2024/1/15 17:33,SF6 Gas Pressure/(MPa),0.525984638
+Table 2,5,2024/1/15 17:33,Key Loc. 1 Temp./(℃),23.84172656
+Table 2,6,2024/1/15 17:53,SF6 gas density/(kg/m³),5.923662617
+Table 2,6,2024/1/15 17:53,SF6 Gas Pressure/(MPa),0.514439886
+Table 2,6,2024/1/15 17:53,Key Loc. 1 Temp./(℃),22.75893069
+Table 3,1,2024/1/1 0:00:00,Loc.1 SF6 Gas Temperature at/(°C),25.950595342876504
+Table 3,1,2024/1/1 0:00:00,Key Loc. 1 Temp./(℃),30.125224502647907
+Table 3,2,2024/1/1 1:00:00,Loc.1 SF6 Gas Temperature at/(°C),25.44751915703806
+Table 3,2,2024/1/1 1:00:00,Key Loc. 1 Temp./(℃),29.281592734430802
+Table 3,3,2024/1/1 2:00:00,Loc.1 SF6 Gas Temperature at/(°C),24.894434880586154
+Table 3,3,2024/1/1 2:00:00,Key Loc. 1 Temp./(℃),29.81471234112229
+Table 3,4,2024/1/1 3:00:00,Loc.1 SF6 Gas Temperature at/(°C),25.705466189873135
+Table 3,4,2024/1/1 3:00:00,Key Loc. 1 Temp./(℃),31.67770081407644
+Table 4,1,2024/1/1 0:00:00,Key Loc. 1 Temp./(℃) [column 1],30.125224502647907
+Table 4,1,2024/1/1 0:00:00,Key Loc. 1 Temp./(℃) [column 2],29.570594458874748
+Table 4,1,2024/1/1 0:00:00,Key Loc. 1 Temp./(℃) [column 3],30.122297503032282
+Table 4,2,2024/1/1 1:00:00,Key Loc. 1 Temp./(℃) [column 1],29.281592734430802
+Table 4,2,2024/1/1 1:00:00,Key Loc. 1 Temp./(℃) [column 2],30.89492437694444
+Table 4,2,2024/1/1 1:00:00,Key Loc. 1 Temp./(℃) [column 3],29.705050321707972
+Table 4,3,2024/1/1 2:00:00,Key Loc. 1 Temp./(℃) [column 1],29.81471234112229
+Table 4,3,2024/1/1 2:00:00,Key Loc. 1 Temp./(℃) [column 2],29.870179300266575
+Table 4,3,2024/1/1 2:00:00,Key Loc. 1 Temp./(℃) [column 3],30.043811471979108
+Table 4,4,2024/1/1 3:00:00,Key Loc. 1 Temp./(℃) [column 1],31.67770081407644
+Table 4,4,2024/1/1 3:00:00,Key Loc. 1 Temp./(℃) [column 2],29.446411758292005
+Table 4,4,2024/1/1 3:00:00,Key Loc. 1 Temp./(℃) [column 3],30.568983079185276
+Table 5,1,2024/1/1 0:00:00,Active Power Load/(MW),93.61038252310497
+Table 5,1,2024/1/1 0:00:00,Average leakage current/(mA),20.395309462458485
+Table 5,2,2024/1/1 1:00:00,Active Power Load/(MW),116.4201516013637
+Table 5,2,2024/1/1 1:00:00,Average leakage current/(mA),19.02362472871663
+Table 5,3,2024/1/1 2:00:00,Active Power Load/(MW),93.11849654822277
+Table 5,3,2024/1/1 2:00:00,Average leakage current/(mA),19.15971856934287
+Table 5,4,2024/1/1 3:00:00,Active Power Load/(MW),109.81765486991594
+Table 5,4,2024/1/1 3:00:00,Average leakage current/(mA),19.47392196778804
+Table 5,5,2024/1/1 4:00:00,Active Power Load/(MW),75.00594285126427
+Table 5,5,2024/1/1 4:00:00,Average leakage current/(mA),18.237167516157307
